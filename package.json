@@ -1,0 +1,29 @@
+{
+  "name": "starter",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist --public-url ./ --no-optimize"
+  },
+  "keywords": [],
+  "author": "youssef toughine",
+  "license": "ISC",
+  "dependencies": {
+    "core-js": "^3.6.5",
+    "fractional": "^1.0.0",
+    "fracty": "^1.0.12",
+    "regenerator-runtime": "^0.13.7"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.97.3"
+  },
+  "parcel": {
+    "staticFiles": {
+      "staticPath": "src/img",
+      "watcherGlob": "**"
+    }
+  }
+}
